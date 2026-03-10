@@ -7,3 +7,4 @@
   * [Master of Puppets effect extension](./Cross‐mod-support#master-of-puppets-effect-extension)
 * [Card tooltip elements](./Card-tooltip-elements)
 * [Calculation contexts](./Calculation-contexts)
+* [Making global tables existent](./Making-global-tables-existent)
