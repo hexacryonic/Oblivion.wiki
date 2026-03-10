@@ -1,4 +1,4 @@
-Several aspects of the mod are designed to streamline cross-mod interactions. This involves the use of Oblivion's global tables, which should be made [existent](../Making-global-tables-existent) first.
+Several aspects of the mod are designed to streamline cross-mod interactions. This involves the use of Oblivion's global tables, which should be made [existent](../wiki/Making-global-tables-existent) first.
 
 # Corruptible Jokers
 * Global tables: `Oblivion.corruption_map`, `Oblivion.corruption_condtion`
