@@ -8,7 +8,8 @@
 <!-------------------->
 
 <tr>
-<td><code>ovn_repetition_from_playing_card</code></td>
+<td><code>ovn_repetition_from_
+playing_card</code></td>
 <td>
 
 ```lua
