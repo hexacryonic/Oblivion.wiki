@@ -2,8 +2,7 @@
 
 <tr>
 <th>Primary key</th>
-<th>Context table</th>
-<th>Description</th>
+<th>Context table, description</th>
 </tr>
 
 <!-------------------->
@@ -20,10 +19,6 @@
     scoring_hand = cards --[[TABLE]],
 }
 ```
-
-</td>
-<td>
-
 Used for adding repetitions *from* playing cards with modifiers. Sent during the main scoring loop, received by enhancements, seals, editions, and stickers, and defined by the `SMODS.calculate_repetitions` hook. (Much thanks to [Paperback](//github.com/Balatro-Paperback/paperback) for the code for this context.)
 
 </td>
@@ -42,10 +37,6 @@ Used for adding repetitions *from* playing cards with modifiers. Sent during the
     ovn_former_form_ability = ability_table --[[card.ability]]
 }
 ```
-
-</td>
-<td>
-
 Sent to the newly transformed (corrupted) Joker after a previous Joker was corrupted. Sent by `Ovn_f.corrupt_joker`.
 
 </td>
@@ -64,10 +55,6 @@ Sent to the newly transformed (corrupted) Joker after a previous Joker was corru
     ovn_former_form_ability = ability_table --[[card.ability]]
 }
 ```
-
-</td>
-<td>
-
 Sent to the newly transformed (purified) Joker after a previous Joker was purified. Sent by `Ovn_f.purify_joker`.
 
 </td>
@@ -90,10 +77,6 @@ Sent to the newly transformed (purified) Joker after a previous Joker was purifi
     -- (e.g. Apache Tears absorption)
 }
 ```
-
-</td>
-<td>
-
 Occurs when Joker corruption occurs. Sent by `Ovn_f.corrupt_joker`.
 
 </td>
@@ -113,10 +96,6 @@ Occurs when Joker corruption occurs. Sent by `Ovn_f.corrupt_joker`.
     ovn_corrupted_card = card
 }
 ```
-
-</td>
-<td>
-
 Occurs when Joker purification occurs. Sent by `Ovn_f.purify_joker`.
 
 </td>
@@ -135,10 +114,6 @@ Occurs when Joker purification occurs. Sent by `Ovn_f.purify_joker`.
     -- Recommended to check G.STATE as well
 }
 ```
-
-</td>
-<td>
-
 Occurs when a run is started or loaded. Sent by the `Game.start_run` hook.
 
 </td>
@@ -157,10 +132,6 @@ Occurs when a run is started or loaded. Sent by the `Game.start_run` hook.
     ovn_ice_xmult = number
 }
 ```
-
-</td>
-<td>
-
 Occurs when an Ice card degrades. Sent by the Ice enhancement register.
 
 </td>
@@ -179,10 +150,6 @@ Occurs when an Ice card degrades. Sent by the Ice enhancement register.
     from_debuff = boolean
 }
 ```
-
-</td>
-<td>
-
 Occurs when a card is removed from deck via selling, destruction, or specified removal. Triggers in the same context as a card's `remove_from_deck` function.
 
 </td>
