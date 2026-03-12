@@ -22,7 +22,10 @@ SMODS.Joker {
     credits = {
         concept = "username(s)",
         art = "username(s)",
-        code = "username(s)"
+        code = "username(s)",
+        music = "username(s)",
+        sound = "username(s)",
+        shader = "username(s),
     }
 }
 ```
