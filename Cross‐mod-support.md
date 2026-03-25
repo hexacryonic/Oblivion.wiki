@@ -11,16 +11,15 @@ Oblivion.corruption_map[initial_joker_key] = corrupted_joker_key
 -- corrupted_joker_key <- '<STRING>' | SMODS.Joker key
 ```
 
-Note that through this method, a Joker can only corrupt into one corrupted Joker.
+Note that through this method, a Joker can only corrupt into one corrupted Joker. On initialization, the game generates the table `Oblivion.purity_map`, which contains key-value pairs; keys are strings corresponding to SMODS.Joker keys, and values are either a string corresponding to SMODS.Joker keys, or a list of such strings.
 
 Optionally, a corruption condition can be defined by adding a key-value pair to `Oblivion.corruption_condition`:
 
 ```lua
-Oblivion.corruption_condition[initial_joker_key] = function() ... return '<BOOLEAN>' end
+Oblivion.corruption_condition[initial_joker_key] = {'<STRING>', function() ... return '<BOOLEAN>'} end
 -- initial_joker_key <- '<STRING>' | SMODS.Joker key
 ```
-
-On initialization, the game generates the table `Oblivion.purity_map`, which contains key-value pairs; keys are strings corresponding to SMODS.Joker keys, and values are either a string corresponding to SMODS.Joker keys, or a list of such strings.
+The first item in the table is a string that needs to be used in the Other localization entry `"ovn_corruption_condition_"..'<STRING>'`. The second item is a function that, if it returns `true`, allows the Joker to be corrupted.
 
 # Corruptible enhancements
 * Global table: `Oblivion.enhancement_corrupt`
